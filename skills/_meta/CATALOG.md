@@ -96,6 +96,10 @@ Cada skill é classificada por prioridade e documentada com escopo completo.
 | 70 | `analise-arquitetural` | ai | Importante | Implementada |
 | 71 | `debug` | ai | Importante | Implementada |
 | 72 | `planejamento-ai` | ai | Importante | Implementada |
+| 73 | `manual-usuario` | documentation | Importante | Implementada |
+| 74 | `documentos-projeto` | documentation | Importante | Implementada |
+| 75 | `proposta-comercial` | documentation | Importante | Implementada |
+| 76 | `video-tutorial` | documentation | Importante | Implementada |
 
 ---
 
@@ -536,6 +540,126 @@ Keep a Changelog ou formato similar.
 - Para escrever documentação geral (usar `@doc-writer`)
 - Para gerar commits (usar `@commit-convention`)
 - Para definir versão de skill (usar versionamento SemVer)
+
+---
+
+### 73. manual-usuario
+
+| Campo | Valor |
+|-------|-------|
+| **Prioridade** | Importante |
+| **Pasta** | `documentation/manual-usuario/` |
+| **Dependências** | Nenhuma |
+
+**Objetivo**
+Criar manuais passo a passo, com capturas reais e linguagem simples, para
+quem usa o sistema no dia a dia e não trabalha com T.I.
+
+**Responsabilidade**
+- Levantar fluxos no build de produção, sem inventar telas
+- Gerar capturas apenas com dados de demonstração
+- Organizar permissões por perfil no começo do manual
+- Escrever uma ação por passo e incluir dicas, glossário e PDF enxuto
+
+**Quando utilizar**
+- Sistema novo com equipe não técnica
+- Treinamento de atendentes e gerentes
+- Atualização do manual após mudança de tela
+
+**Quando NÃO utilizar**
+- Para documentar API ou código (usar `@doc-writer`)
+- Para narração em vídeo (usar `@video-tutorial`)
+- Para propostas comerciais (usar `@proposta-comercial`)
+
+---
+
+### 74. documentos-projeto
+
+| Campo | Valor |
+|-------|-------|
+| **Prioridade** | Importante |
+| **Pasta** | `documentation/documentos-projeto/` |
+| **Dependências** | Nenhuma |
+
+**Objetivo**
+Manter README, HANDOFF, AGENTS e ADRs como fonte de verdade operacional,
+separando estado atual de histórico para retomar o projeto em outra máquina.
+
+**Responsabilidade**
+- Colocar data, commit, URLs e regras duras no topo do handoff
+- Marcar explicitamente o conteúdo histórico
+- Registrar números com origem e data da medição
+- Listar comandos executados e armadilhas ambientais, sem expor segredos
+
+**Quando utilizar**
+- Retomar projeto em outra máquina ou por outra pessoa
+- Passar bastão após sessão longa
+- Onboarding de novo desenvolvedor ou agente
+
+**Quando NÃO utilizar**
+- Para referência de API ou código (usar `@doc-writer`)
+- Para gerar changelog (usar `@changelog`)
+- Para decidir arquitetura sem ADR e aprovação
+
+---
+
+### 75. proposta-comercial
+
+| Campo | Valor |
+|-------|-------|
+| **Prioridade** | Importante |
+| **Pasta** | `documentation/proposta-comercial/` |
+| **Dependências** | Nenhuma |
+
+**Objetivo**
+Transformar um diagnóstico em proposta aprovável: escopo claro, fora de
+escopo, prazo honesto e provas reais, sem jargão ou promessa inventada.
+
+**Responsabilidade**
+- Escrever o desafio com as palavras do cliente
+- Listar entregáveis verificáveis e etapas de execução
+- Condicionar prazo a acessos, conteúdo e aprovações
+- Classificar cases com honestidade e registrar garantia e aceite
+
+**Quando utilizar**
+- Proposta após reunião de diagnóstico
+- Orçamento de site, sistema ou automação
+- Revisão de proposta antiga antes de reenviar
+
+**Quando NÃO utilizar**
+- Para documentação técnica (usar `@doc-writer`)
+- Para manual de usuário (usar `@manual-usuario`)
+- Para inventar preço, prazo ou depoimento
+
+---
+
+### 76. video-tutorial
+
+| Campo | Valor |
+|-------|-------|
+| **Prioridade** | Importante |
+| **Pasta** | `documentation/video-tutorial/` |
+| **Dependências** | Nenhuma |
+
+**Objetivo**
+Produzir MP4 curto e narrado, com slides e capturas de demonstração, para
+treinar equipes sem exigir leitura de documentação técnica.
+
+**Responsabilidade**
+- Roteiro em blocos de um passo com texto na tela e narração alinhados
+- Síntese com `narrar --voice pt-BR-FranciscaNeural` (requer internet)
+- Medir cada áudio com `ffprobe` e concatenar com `ffmpeg -f concat`
+- Validar 1920x1080, h264/aac, `+faststart` e legibilidade no celular
+
+**Quando utilizar**
+- Tutorial de sistema interno para atendentes
+- Treinamento de gerentes e administradores
+- Atualização de vídeo após mudança de tela
+
+**Quando NÃO utilizar**
+- Para manual em PDF (usar `@manual-usuario`)
+- Para apresentação sem narração (usar `@palestras`)
+- Para gravar tela com dados reais de clientes
 
 ---
 
@@ -2695,3 +2819,10 @@ changelog        ← referenciar antes de release
 
 64. `migration-helper` — migrações de banco
 65. `env-setup` — onboarding
+
+### Fase 8: Documentação de entrega (implementar quando necessário)
+
+73. `manual-usuario` — manuais para usuários finais
+74. `documentos-projeto` — handoff e estado atual
+75. `proposta-comercial` — propostas e orçamentos
+76. `video-tutorial` — tutoriais narrados

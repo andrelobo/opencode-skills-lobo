@@ -17,7 +17,7 @@ opencode-skills-lobo/
 │   ├── code-quality/          # 2 skills de qualidade
 │   ├── database/              # 3 skills de banco de dados
 │   ├── devops/                # 10 skills de DevOps
-│   ├── documentation/         # 1 skill de documentação
+│   ├── documentation/         # 5 skills de documentação
 │   ├── education/             # 14 skills de educação
 │   ├── foundation/            # 3 skills fundamentais
 │   ├── frontend/              # 2 skills de frontend
@@ -91,7 +91,7 @@ node dsh/sync-skills.mjs          # só as skills (grava skills.manifest.json)
 | Code Quality | 2 | Qualidade de código |
 | Database | 3 | Bancos de dados |
 | DevOps | 10 | DevOps e infraestrutura |
-| Documentation | 1 | Documentação |
+| Documentation | 5 | Documentação |
 | Education | 14 | Educação e ensino |
 | Foundation | 3 | Fundamentos do OpenCode |
 | Frontend | 2 | Desenvolvimento frontend |
@@ -100,7 +100,7 @@ node dsh/sync-skills.mjs          # só as skills (grava skills.manifest.json)
 | Security | 3 | Segurança |
 | Testing | 4 | Testes |
 
-Total: **90 skills** — fonte da verdade é `dsh/skills.manifest.json`.
+Total: **94 skills** — fonte da verdade é `dsh/skills.manifest.json`.
 
 ## Formato de uma Skill
 

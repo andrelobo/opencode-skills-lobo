@@ -10,7 +10,7 @@ Biblioteca completa de **90+ skills** para o OpenCode, organizadas em 16 categor
 
 | Métrica | Valor |
 |---------|-------|
-| Total de Skills | **90** |
+| Total de Skills | **94** |
 | Categorias | **16** |
 | Média de Linhas | **112** |
 | Score QA | **100/100** |
@@ -71,7 +71,7 @@ git pull
 | 6 | Code Quality | 2 | Qualidade de código |
 | 7 | Database | 3 | Bancos de dados |
 | 8 | DevOps | 10 | DevOps e infraestrutura |
-| 9 | Documentation | 1 | Documentação |
+| 9 | Documentation | 5 | Documentação |
 | 10 | Education | 14 | Educação e ensino |
 | 11 | Foundation | 3 | Fundamentos do OpenCode |
 | 12 | Frontend | 2 | Desenvolvimento frontend |
@@ -139,7 +139,7 @@ opencode-skills-lobo/
 │       ├── build-presets.mjs  # gera os presets a partir do preset standard
 │       ├── install.mjs        # instala/remove o bloco no perfil do harness
 │       └── presets.patch.yml  # 5 agent presets gerados
-└── skills/            # 90 skills em 16 categorias
+└── skills/            # 94 skills em 16 categorias
     ├── ai/
     ├── api/
     ├── architecture/

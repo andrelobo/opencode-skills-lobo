@@ -1,11 +1,11 @@
 {
   "generatedBy": "dsh/sync-skills.mjs",
-  "repo": "/home/lobo/Área de trabalho/KODE/opencode-skills-lobo",
+  "repo": "/home/lobo/.config/opencode/skills",
   "scopes": [
     "project",
     "user"
   ],
-  "total": 90,
+  "total": 94,
   "categories": {
     "ai": 13,
     "api": 5,
@@ -15,7 +15,7 @@
     "code-quality": 2,
     "database": 3,
     "devops": 10,
-    "documentation": 1,
+    "documentation": 5,
     "education": 14,
     "foundation": 3,
     "frontend": 2,
@@ -332,6 +332,34 @@
       "description": "Use when creating or updating technical docs for code, APIs, or systems. Use ONLY when the task is about documentation, not code review.",
       "lines": 139,
       "path": "skills/documentation/doc-writer/SKILL.md"
+    },
+    {
+      "name": "documentos-projeto",
+      "category": "documentation",
+      "description": "Use when writing README, HANDOFF, ADRs and project state docs. Use ONLY when the task is about project operations, not API or code reference.",
+      "lines": 75,
+      "path": "skills/documentation/documentos-projeto/SKILL.md"
+    },
+    {
+      "name": "manual-usuario",
+      "category": "documentation",
+      "description": "Use when creating step-by-step user manuals with screenshots for non-technical end users. Use ONLY when the audience is end users, not developers.",
+      "lines": 74,
+      "path": "skills/documentation/manual-usuario/SKILL.md"
+    },
+    {
+      "name": "proposta-comercial",
+      "category": "documentation",
+      "description": "Use when drafting commercial proposals and quotes for clients. Use ONLY when the task is about commercial docs, not technical docs or user manuals.",
+      "lines": 76,
+      "path": "skills/documentation/proposta-comercial/SKILL.md"
+    },
+    {
+      "name": "video-tutorial",
+      "category": "documentation",
+      "description": "Use when producing narrated tutorial videos with slides, TTS and ffmpeg. Use ONLY when the task is about tutorials, not slide-only presentations.",
+      "lines": 75,
+      "path": "skills/documentation/video-tutorial/SKILL.md"
     },
     {
       "name": "apostilas",
